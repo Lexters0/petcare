@@ -1,0 +1,1 @@
+{"expo":{"name":"PetCare","slug":"petcare","version":"1.0.0","scheme":"petcare","orientation":"portrait","userInterfaceStyle":"light","plugins":["expo-router",["expo-notifications",{"color":"#2BB89A"}],["expo-image-picker",{"photosPermission":"O PetCare acessa suas fotos para escolher a foto do animal."}]],"ios":{"supportsTablet":true},"android":{"package":"com.petcare.app"}}}
